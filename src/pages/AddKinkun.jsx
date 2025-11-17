@@ -1,5 +1,5 @@
 import React from "react";
-import Footer from "./../components/footer";
+import Footer from "./../components/Footer";
 import food from "./../assets/food.png";
 import { Link } from "react-router-dom";
 import { useState } from "react";
